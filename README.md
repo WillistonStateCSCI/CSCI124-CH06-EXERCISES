@@ -75,14 +75,14 @@ Your program must contain at least the following functions: a function that calc
 1 2 3 4 5    
 **Output:**  
 The mean of the numbers is: 3.00  
-The standard dseviation of the numbers is: 1.41   
+The standard deviation of the numbers is: 1.41   
 
 ### CH06PE12 Test 2
 **Input:**  
 1 22 333 4444 55555    
 **Output:**  
 The mean of the numbers is: 12071.00  
-The standard dseviation of the numbers is: 21806.76  
+The standard deviation of the numbers is: 21806.76  
 
 ## CH06PE18 Instructions  
 The statements in the provided program found in *CH06PE18.cpp* are not in the correct order. Rearrange the statements so that the program outputs the total time an employee spent on the job each day. 

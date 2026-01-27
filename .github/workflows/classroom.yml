@@ -107,6 +107,104 @@ jobs:
         comparison-method: contains
         timeout: 10
         max-score: 1
+    - name: CH06PE18 Test 1
+      id: ch06pe18-test-1
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE18 Test 1
+        setup-command: g++ CH06PE18.cpp -o test
+        command: "./test"
+        input: |-
+          y
+          Bob
+          5
+          15
+          y
+          7
+          30
+          n
+        expected-output: |-
+          Bob
+          Time spent on job: 14 hour(s) and 15 minutes.
+        comparison-method: contains
+        timeout: 10
+        max-score: 1
+    - name: CH08PE18 Test 2
+      id: ch08pe18-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH08PE18 Test 2
+        setup-command: g++ CH06PE18 -o test
+        command: "./test"
+        input: |-
+          y
+          Jim
+          9
+          30
+          y
+          10
+          45
+          y
+        expected-output: |-
+          Jim
+          Time spent on job: 1 hour(s) and 15 minutes.
+        comparison-method: contains
+        timeout: 10
+        max-score: 1
+    - name: CH08PE24 Test 1
+      id: ch08pe24-test-1
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH08PE24 Test 1
+        setup-command: g++ CH08PE24.cpp -o test
+        command: "./test"
+        input: '256'
+        expected-output: |-
+          The number of even digits: 2
+          The number of odd digits: 1
+          The number of zeros: 0
+        comparison-method: contains
+        timeout: 10
+        max-score: 1
+    - name: CH06PE24 Test 2
+      id: ch06pe24-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE24 Test 2
+        setup-command: g++ CH06PE24.cpp -o test
+        command: "./test"
+        input: '2026'
+        expected-output: |-
+          The number of even digits: 4
+          The number of odd digits: 0
+          The number of zeros: 1
+        comparison-method: contains
+        timeout: 10
+        max-score: 1
+    - name: CH06PE32 Test 2
+      id: ch06pe32-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE32 Test 2
+        setup-command: g++ CH06PE32.cpp -o test
+        command: "./test"
+        input: 108 12
+        expected-output: gcd(108, 12) = 12
+        comparison-method: contains
+        timeout: 10
+        max-score: 1
+    - name: CH06PE32 Test 2
+      id: ch06pe32-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE32 Test 2
+        setup-command: g++ CH06PE32.cpp -o test
+        command: "./test"
+        input: 85 153
+        expected-output: gcd(85, 153) = 17
+        comparison-method: contains
+        timeout: 10
+        max-score: 1
     - name: Autograding Reporter
       uses: classroom-resources/autograding-grading-reporter@v1
       env:
@@ -117,5 +215,10 @@ jobs:
         CH06PE08-TEST-3_RESULTS: "${{steps.ch06pe08-test-3.outputs.result}}"
         CH06PE12-TEST-1_RESULTS: "${{steps.ch06pe12-test-1.outputs.result}}"
         CH06PE12-TEST-2_RESULTS: "${{steps.ch06pe12-test-2.outputs.result}}"
+        CH06PE18-TEST-1_RESULTS: "${{steps.ch06pe18-test-1.outputs.result}}"
+        CH08PE18-TEST-2_RESULTS: "${{steps.ch08pe18-test-2.outputs.result}}"
+        CH08PE24-TEST-1_RESULTS: "${{steps.ch08pe24-test-1.outputs.result}}"
+        CH06PE24-TEST-2_RESULTS: "${{steps.ch06pe24-test-2.outputs.result}}"
+        CH06PE32-TEST-2_RESULTS: "${{steps.ch06pe32-test-2.outputs.result}}"
       with:
-        runners: ch06pe02-test-1,ch06pe02-test-2,ch06pe08-test-1,ch06pe08-test-2,ch06pe08-test-3,ch06pe12-test-1,ch06pe12-test-2
+        runners: ch06pe02-test-1,ch06pe02-test-2,ch06pe08-test-1,ch06pe08-test-2,ch06pe08-test-3,ch06pe12-test-1,ch06pe12-test-2,ch06pe18-test-1,ch08pe18-test-2,ch08pe24-test-1,ch06pe24-test-2,ch06pe32-test-2,ch06pe32-test-2

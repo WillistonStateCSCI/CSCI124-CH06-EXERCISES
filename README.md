@@ -21,42 +21,6 @@ e is a vowel: 1
 X  
 **Output:**  
 X is a vowel: 0   
-
-## CH06PE08 Instructions  
-The included program found in *CH06PE08.cpp* is designed to find the area of a rectangle, the area of a circle, or the volume of a cylinder. 
-
-However:
-* the statements are in the incorrect order; 
-* the function calls are incorrect; 
-* the logical expression in the while loop is incorrect; 
-* the function definitions are incorrect; 
-* You may assume that the value of π = **3.14159**.
-
-Rewrite the program so that it works correctly. Your program must be properly indented. (Note that the program is menu driven and allows the user to run the program as long as the user wishes.)
-
-> Format your output with `setprecision(2)` to ensure the proper number of decimals for testing!
-
-### CH06PE08 Test 1
-**Input:**  
-1  
-3 5  
-**Output:**  
-Area = 15.00   
-
-### CH06PE08 Test 2
-**Input:**  
-2  
-4    
-**Output:**  
-Area = 50.27  
-
-### CH06PE08 Test 3
-**Input:**  
-3  
-8 12    
-**Output:**  
-Volume = 2412.74   
-
 ## CH06PE12 Instructions  
 Write a program that takes, as input, five numbers and outputs the mean (average) and standard deviation of the numbers. If the numbers are _x&#8321;, x&#8322;, x&#8323;, x&#8324;, and x&#8325;_, then the mean is:  
 
@@ -83,45 +47,6 @@ The standard deviation of the numbers is: 1.41
 **Output:**  
 The mean of the numbers is: 12071.00  
 The standard deviation of the numbers is: 21806.76  
-
-## CH06PE18 Instructions  
-The statements in the provided program found in *CH06PE18.cpp* are not in the correct order. Rearrange the statements so that the program outputs the total time an employee spent on the job each day. 
-The program asks the user to:
-* enter the employee’s name,
-* the arrival time (arrival hour, arrival minute, AM or PM),
-* departure time (departure hour, departure minute, AM or PM).
-
-The program also allows the user to run the program as long as the user wishes. After rearranging the statements, your program must be properly indented.
-
-### CH06PE18 Test 1
-**Input:**  
-y  
-Bob  
-5  
-15  
-y  
-7  
-30  
-n    
-**Output:**  
-Bob  
-Time spent on job: 14 hour(s) and 15 minutes.  
-
-### CH06PE18 Test 2
-**Input:**  
-y  
-Jim  
-9  
-30    
-y  
-10    
-45  
-y    
-**Output:**  
-Jim  
-Time spent on job: 1 hour(s) and 15 minutes.  
-
-
 ## CH06PE24 Instructions  
 Write a function named `digitCount` that takes as a parameter an integer (as a `long long` value) and returns the number of odd, even, and zero digits. Also, write a program to test your function.
 

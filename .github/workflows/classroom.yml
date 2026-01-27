@@ -37,10 +37,55 @@ jobs:
         comparison-method: contains
         timeout: 10
         max-score: 2
+    - name: CH06PE08 Test 1
+      id: ch06pe08-test-1
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE08 Test 1
+        setup-command: g++ CH06PE08.cpp -o test
+        command: "./test"
+        input: |-
+          1
+          3 5
+        expected-output: Area = 15.00
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
+    - name: CH06PE08 Test 2
+      id: ch06pe08-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE08 Test 2
+        setup-command: g++ CH06PE08.cpp -o test
+        command: "./test"
+        input: |-
+          2
+          4
+        expected-output: Area = 50.27
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
+    - name: CH06PE08 Test 3
+      id: ch06pe08-test-3
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH06PE08 Test 3
+        setup-command: g++ CH06PE08.cpp -o test
+        command: "./test"
+        input: |-
+          3
+          8 12
+        expected-output: Volume = 2412.74
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
     - name: Autograding Reporter
       uses: classroom-resources/autograding-grading-reporter@v1
       env:
         CH06PE02-TEST-1_RESULTS: "${{steps.ch06pe02-test-1.outputs.result}}"
         CH06PE02-TEST-2_RESULTS: "${{steps.ch06pe02-test-2.outputs.result}}"
+        CH06PE08-TEST-1_RESULTS: "${{steps.ch06pe08-test-1.outputs.result}}"
+        CH06PE08-TEST-2_RESULTS: "${{steps.ch06pe08-test-2.outputs.result}}"
+        CH06PE08-TEST-3_RESULTS: "${{steps.ch06pe08-test-3.outputs.result}}"
       with:
-        runners: ch06pe02-test-1,ch06pe02-test-2
+        runners: ch06pe02-test-1,ch06pe02-test-2,ch06pe08-test-1,ch06pe08-test-2,ch06pe08-test-3
